@@ -17,7 +17,7 @@ RUN curl -L -o youtube-dl https://github.com/ytdl-org/youtube-dl/releases/downlo
 
 FROM ghcr.io/tailscale/tailscale:v1.104.4 AS tailscale
 
-FROM linuxserver/plex:1.43.5
+FROM linuxserver/plex:1.43.6
 
 ARG TARGETPLATFORM
 
